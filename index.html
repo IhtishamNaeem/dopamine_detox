@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dopamine Detox Protocol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-black: #000000;
+            --text-gray: #4a4a4a;
+            --border-thick: 4px solid #000;
+            --border-thin: 1px solid #e0e0e0;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-black);
+            margin: 0;
+            padding: 40px;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            font-family: 'Inter', sans-serif; /* English Headings */
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            margin: 0;
+        }
+        
+        .bangla-heading {
+            font-family: 'Hind Siliguri', sans-serif;
+            font-weight: 600;
+        }
+
+        /* Cover Section */
+        header {
+            text-align: center;
+            padding-bottom: 40px;
+            border-bottom: var(--border-thick);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 3em;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: var(--text-gray);
+            font-weight: 500;
+        }
+
+        /* Warning Box */
+        .warning-box {
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+            border-radius: 0; /* Sharp edges for minimalism */
+            margin-bottom: 50px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .warning-icon {
+            font-size: 2em;
+            margin-right: 15px;
+            line-height: 1;
+        }
+
+        .warning-title {
+            font-weight: 800;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+            display: block;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Phase Styling */
+        .phase-section {
+            margin-bottom: 50px;
+            page-break-inside: avoid;
+        }
+
+        .phase-header {
+            border-left: var(--border-thick);
+            padding-left: 20px;
+            margin-bottom: 30px;
+        }
+
+        .phase-title {
+            font-size: 1.8em;
+            font-weight: 800;
+        }
+
+        .phase-sub {
+            font-style: italic;
+            color: var(--text-gray);
+        }
+
+        /* Step Items */
+        .step-item {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: var(--border-thin);
+        }
+
+        .step-item:last-child {
+            border-bottom: none;
+        }
+
+        .step-title {
+            font-size: 1.3em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .icon {
+            margin-right: 10px;
+            font-size: 1.1em;
+        }
+
+        .action-box {
+            background-color: #f4f4f4;
+            padding: 15px;
+            margin-top: 10px;
+            font-size: 0.95em;
+            border-left: 3px solid #000;
+        }
+
+        .tag {
+            font-weight: 700;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8em;
+            text-transform: uppercase;
+            margin-right: 5px;
+        }
+
+        /* Tracker Section */
+        .tracker-section {
+            border: 2px solid #000;
+            padding: 30px;
+            margin-top: 50px;
+            page-break-before: always; /* New Page for Tracker */
+        }
+
+        .tracker-title {
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: 800;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .checkbox {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #000;
+            margin-right: 15px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 0.9em;
+            color: var(--text-gray);
+        }
+
+        .author-box {
+            margin-top: 10px;
+            font-weight: 700;
+            color: #000;
+        }
+
+        .links a {
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px solid #000;
+            margin: 0 5px;
+        }
+
+        @media print {
+            body { padding: 0; }
+            .warning-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .action-box { background-color: #f4f4f4 !important; -webkit-print-color-adjust: exact; }
+            a { text-decoration: none; color: #000; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>THE DOPAMINE<br>DETOX PROTOCOL 🧪</h1>
+        <div class="subtitle bangla-heading">৩ দিনে ব্রেইন রিসেট এবং ফোকাস ফিরিয়ে আনার গাইড</div>
+        <div style="font-size: 0.9em; margin-top: 5px; font-family: 'Inter';">(Science + Sunnah Edition)</div>
+    </header>
+
+    <div class="warning-box">
+        <div class="warning-icon">⚠️</div>
+        <div>
+            <span class="warning-title">WARNING: SYSTEM OVERLOAD</span>
+            আপনার ব্রেইন এখন 'ওভার-স্টিমুলেটেড'। এই প্রোটোকলটি আপনার ব্রেইনের ডোপামিন রিসেপ্টরগুলোকে হিলিং করার জন্য ডিজাইন করা হয়েছে।
+        </div>
+    </div>
+
+    <div class="phase-section">
+        <div class="phase-header">
+            <div class="phase-title">PHASE 1: THE HARDWARE RESET</div>
+            <div class="phase-sub">(Day 1) - পরিবেশ পরিবর্তন করুন।</div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-title"><span class="icon">⚙️</span> ১. দ্য গ্রেস্কেল মেথড (The Grayscale Method)</div>
+            <div>রঙিন আইকনগুলো ব্রেইনে চকলেট খাওয়ার মতো আনন্দ দেয়।</div>
+            <div class="action-box">
+                <span class="tag">ACTION:</span> ফোনের সেটিংসে যান > Accessibility > Display > Color Filters > Grayscale অন করুন।
+            </div>
+            <div style="margin-top: 5px; font-size: 0.9em;">
+                <span class="tag">RESULT:</span> আপনার ফোন এখন সাদা-কালো। ইনস্টাগ্রাম বা গেম এখন আর আকর্ষণীয় লাগবে না। ব্রেইন বোর হবে, আর এটাই আমাদের দরকার।
+            </div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-title"><span class="icon">🔕</span> ২. নোটিফিকেশন ফায়ারওয়াল (Notification Firewall)</div>
+            <div class="action-box">
+                <span class="tag">ACTION:</span> সোশ্যাল মিডিয়া, ইউটিউব এবং শপিং অ্যাপের সব 'Push Notification' অফ করে দিন।
+            </div>
+            <div style="margin-top: 5px; font-size: 0.9em;">
+                <span class="tag">LOGIC:</span> আপনি ফোন চেক করবেন আপনার প্রয়োজনে, অ্যাপের প্রয়োজনে নয়।
+            </div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-title"><span class="icon">🛌</span> ৩. বেডরুম স্যানিটেশন (Bedroom Sanitation)</div>
+            <div class="action-box">
+                <span class="tag">ACTION:</span> ফোন এবং ল্যাপটপ বেডরুমের বাইরে চার্জ দিন।
+            </div>
+            <div style="margin-top: 5px; font-size: 0.9em;">
+                <span class="tag">SUNNAH:</span> ঘুমানোর আগে বিছানা ঝেড়ে নেওয়া এবং ওযু করে শোয়া।
+            </div>
+        </div>
+    </div>
+
+    <div class="phase-section">
+        <div class="phase-header">
+            <div class="phase-title">PHASE 2: THE SOFTWARE UPDATE</div>
+            <div class="phase-sub">(Day 2) - অভ্যাস পরিবর্তন করুন।</div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-title"><span class="icon">🔄</span> ৪. রিপ্লেসমেন্ট রুল (The Replacement Rule)</div>
+            <div>বদভ্যাস কখনো 'মুছে' ফেলা যায় না, 'রিপ্লেস' করতে হয়। যখনই ফোন ধরতে ইচ্ছে করবে (Trigger), তখন নিচের যেকোনো একটি কাজ করুন:</div>
+            <div class="action-box">
+                <ul>
+                    <li>এক গ্লাস পানি খান।</li>
+                    <li>১০ বার ইস্তেগফার পড়ুন।</li>
+                    <li>বারান্দায় গিয়ে ১ মিনিট আকাশ দেখুন।</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-title"><span class="icon">🧘</span> ৫. বোরডম থেরাপি (Embrace Boredom)</div>
+            <div>বোর হওয়া ভালো। বোর হলে ব্রেইনের 'Default Mode Network' চালু হয়, যা ক্রিয়েটিভিটি বাড়ায়।</div>
+            <div class="action-box">
+                <span class="tag">ACTION:</span> আজ কোনো মিউজিক বা পডকাস্ট ছাড়া ১০ মিনিট শুধু বসে থাকুন। নিজেকে নিজের চিন্তার সাথে একা হতে দিন।
+            </div>
+        </div>
+    </div>
+
+    <div class="phase-section">
+        <div class="phase-header">
+            <div class="phase-title">PHASE 3: THE SPIRITUAL RECHARGE</div>
+            <div class="phase-sub">(Day 3) - আত্মার খোরাক।</div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-title"><span class="icon">🎧</span> ৬. কুরআনিক হিলিং (Quranic Sound Healing)</div>
+            <div>নেটফ্লিক্সের হাই-বিটস আপনার ব্রেইন ওয়েভকে অস্থির করে দিয়েছে।</div>
+            <div class="action-box">
+                <span class="tag">ACTION:</span> মাগরিবের পর ২০ মিনিট হেডফোন লাগিয়ে কারী আব্দুল বাসিত বা মিশারি রশিদের তিলাওয়াত শুনুন। কুরআনের রিদম আপনার হার্ট রেট সিঙ্ক (Sync) করবে।
+            </div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-title"><span class="icon">🤲</span> ৭. তাহাজ্জুদ কানেকশন (The Direct Line)</div>
+            <div>ডিটক্সের শেষ ধাপ হলো রবের সাথে কানেক্ট হওয়া।</div>
+            <div class="action-box">
+                <span class="tag">ACTION:</span> শেষ রাতে উঠে মাত্র ২ রাকাত নামাজ পড়ুন। সিজদায় গিয়ে বলুন— "ইয়া রব, আমি দুনিয়ার কোলাহলে ক্লান্ত। আমাকে প্রশান্তি দাও।"
+            </div>
+        </div>
+    </div>
+
+    <div class="tracker-section">
+        <div class="tracker-title">BONUS: 30-DAY CHALLENGE TRACKER</div>
+        
+        <div class="checklist-item">
+            <div class="checkbox"></div>
+            <div>আজ আমি ঘুমানোর ১ ঘণ্টা আগে ফোন ধরিনি।</div>
+        </div>
+        <div class="checklist-item">
+            <div class="checkbox"></div>
+            <div>আজ আমি ফজরের পর সোশ্যাল মিডিয়া চেক করিনি।</div>
+        </div>
+        <div class="checklist-item">
+            <div class="checkbox"></div>
+            <div>আজ আমি ১০ মিনিট কুরআন শুনেছি।</div>
+        </div>
+    </div>
+
+    <footer>
+        <div style="font-style: italic;">"আপনার ফোকাসই আপনার কারেন্সি। তা সস্তা বিনোদনে খরচ করবেন না।"</div>
+        <div class="author-box">
+            ইহতিশামুল হক নাঈম<br>
+            <span style="font-weight: normal; font-size: 0.9em;">AI Engineer & Islamic Scholar</span>
+        </div>
+        <div class="links" style="margin-top: 15px;">
+            <a href="https://www.facebook.com/naeemazhar2" target="_blank">FACEBOOK</a>
+            <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YOUTUBE</a>
+        </div>
+    </footer>
+
+</body>
+</html>
